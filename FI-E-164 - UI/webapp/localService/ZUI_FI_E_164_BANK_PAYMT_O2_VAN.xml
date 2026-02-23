@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="4.0" xmlns:edmx="http://docs.oasis-open.org/odata/ns/edmx">
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMON',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Common.v1" Alias="Common"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_UI',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.UI.v1" Alias="UI"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_COMMUNICATION',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Communication.v1" Alias="Communication"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_PERSONALDATA',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.PersonalData.v1" Alias="PersonalData"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_VALIDATION',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="Org.OData.Validation.V1" Alias="Validation"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_ANALYTICS',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.Analytics.v1" Alias="Analytics"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../catalogservice;v=2/Vocabularies(TechnicalName='%2FIWBEP%2FVOC_HTML5',Version='0001',SAP__Origin='')/$value">
+        <edmx:Include Namespace="com.sap.vocabularies.HTML5.v1" Alias="HTML5"/>
+    </edmx:Reference>
+    <edmx:Reference Uri="../../../sap/zui_fi_e_164_bank_paymt_o2/$metadata">
+        <edmx:Include Namespace="ZUI_FI_E_164_BANK_PAYMT_O2" Alias="SAP"/>
+    </edmx:Reference>
+    <edmx:DataServices>
+        <Schema Namespace="zui_fi_e_164_bank_paymt_o2_van.v1" xmlns="http://docs.oasis-open.org/odata/ns/edm">
+            <Annotations Target="cds_zui_fi_e_164_bank_payment.BankPaymentType">
+                <Annotation Term="UI.DataPoint" Qualifier="AccountingDocument">
+                    <Record>
+                        <PropertyValue Property="Value" Path="AccountingDocument"/>
+                        <PropertyValue Property="Title" String="AccountingDocument"/>
+                        <PropertyValue Property="TargetValue" Path="AccountingDocument"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="AccountingDocumentItem">
+                    <Record>
+                        <PropertyValue Property="Value" Path="AccountingDocumentItem"/>
+                        <PropertyValue Property="Title" String="AccountingDocumentItem"/>
+                        <PropertyValue Property="TargetValue" Path="AccountingDocumentItem"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="AmountInLocalCurrency">
+                    <Record>
+                        <PropertyValue Property="Value" Path="AmountInLocalCurrency"/>
+                        <PropertyValue Property="Title" String="AmountInLocalCurrency"/>
+                        <PropertyValue Property="TargetValue" Path="AmountInLocalCurrency"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="Customer">
+                    <Record>
+                        <PropertyValue Property="Value" Path="Customer"/>
+                        <PropertyValue Property="Title" String="Customer"/>
+                        <PropertyValue Property="TargetValue" Path="Customer"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="DocumentDate">
+                    <Record>
+                        <PropertyValue Property="Value" Path="DocumentDate"/>
+                        <PropertyValue Property="Title" String="DocumentDate"/>
+                        <PropertyValue Property="TargetValue" Path="DocumentDate"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="DocumentType">
+                    <Record>
+                        <PropertyValue Property="Value" Path="DocumentType"/>
+                        <PropertyValue Property="Title" String="DocumentType"/>
+                        <PropertyValue Property="TargetValue" Path="DocumentType"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="FiscalYear">
+                    <Record>
+                        <PropertyValue Property="Value" Path="FiscalYear"/>
+                        <PropertyValue Property="Title" String="FiscalYear"/>
+                        <PropertyValue Property="TargetValue" Path="FiscalYear"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="PayingCompanyCode">
+                    <Record>
+                        <PropertyValue Property="Value" Path="PayingCompanyCode"/>
+                        <PropertyValue Property="Title" String="PayingCompanyCode"/>
+                        <PropertyValue Property="TargetValue" Path="PayingCompanyCode"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="PaymentBatch">
+                    <Record>
+                        <PropertyValue Property="Value" Path="PaymentBatch"/>
+                        <PropertyValue Property="Title" String="PaymentBatch"/>
+                        <PropertyValue Property="TargetValue" Path="PaymentBatch"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="PaymentDocument">
+                    <Record>
+                        <PropertyValue Property="Value" Path="PaymentDocument"/>
+                        <PropertyValue Property="Title" String="PaymentDocument"/>
+                        <PropertyValue Property="TargetValue" Path="PaymentDocument"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="PaymentRunDate">
+                    <Record>
+                        <PropertyValue Property="Value" Path="PaymentRunDate"/>
+                        <PropertyValue Property="Title" String="PaymentRunDate"/>
+                        <PropertyValue Property="TargetValue" Path="PaymentRunDate"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="PaymentRunID">
+                    <Record>
+                        <PropertyValue Property="Value" Path="PaymentRunID"/>
+                        <PropertyValue Property="Title" String="PaymentRunID"/>
+                        <PropertyValue Property="TargetValue" Path="PaymentRunID"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="PostingDate">
+                    <Record>
+                        <PropertyValue Property="Value" Path="PostingDate"/>
+                        <PropertyValue Property="Title" String="PostingDate"/>
+                        <PropertyValue Property="TargetValue" Path="PostingDate"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.DataPoint" Qualifier="ReferenceDocumentNumber">
+                    <Record>
+                        <PropertyValue Property="Value" Path="ReferenceDocumentNumber"/>
+                        <PropertyValue Property="Title" String="ReferenceDocumentNumber"/>
+                        <PropertyValue Property="TargetValue" Path="ReferenceDocumentNumber"/>
+                    </Record>
+                </Annotation>
+                <Annotation Term="UI.LineItem">
+                    <Collection>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Payment Run Date"/>
+                            <PropertyValue Property="Value" Path="PaymentRunDate"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Payment Run ID"/>
+                            <PropertyValue Property="Value" Path="PaymentRunID"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Company Code"/>
+                            <PropertyValue Property="Value" Path="PayingCompanyCode"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Customer"/>
+                            <PropertyValue Property="Value" Path="Customer"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Payment Document Number"/>
+                            <PropertyValue Property="Value" Path="PaymentDocument"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Invoice Document Number"/>
+                            <PropertyValue Property="Value" Path="AccountingDocument"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Fiscal Year"/>
+                            <PropertyValue Property="Value" Path="FiscalYear"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Item"/>
+                            <PropertyValue Property="Value" Path="AccountingDocumentItem"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Reference"/>
+                            <PropertyValue Property="Value" Path="ReferenceDocumentNumber"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Amount"/>
+                            <PropertyValue Property="Value" Path="AmountInLocalCurrency"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Document Type"/>
+                            <PropertyValue Property="Value" Path="DocumentType"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Document Date"/>
+                            <PropertyValue Property="Value" Path="DocumentDate"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Posting Date"/>
+                            <PropertyValue Property="Value" Path="PostingDate"/>
+                            <Annotation Term="UI.Importance" EnumMember="UI.ImportanceType/High"/>
+                        </Record>
+                    </Collection>
+                </Annotation>
+                <Annotation Term="UI.SelectionFields">
+                    <Collection>
+                        <PropertyPath>PaymentBatch</PropertyPath>
+                    </Collection>
+                </Annotation>
+            </Annotations>
+        </Schema>
+    </edmx:DataServices>
+</edmx:Edmx>
